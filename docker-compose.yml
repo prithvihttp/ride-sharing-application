@@ -20,7 +20,7 @@ services:
     image: mysql:8.0
     container_name: mysql-rideshare
     environment:
-      MYSQL_ROOT_PASSWORD: *****
+      MYSQL_ROOT_PASSWORD: ****
       MYSQL_DATABASE: ride_db
     ports:
       - "3306:3306"
